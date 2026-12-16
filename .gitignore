@@ -44,8 +44,10 @@ Thumbs.db
 *.swp
 *.swo
 
-# Local Specifications
+# Local Specifications & Guides
 docs/TZ.md
+docs/guide/
+FULLSTACK_GUIDE.md
 
 # Local Agent Skills & Instructions
 .agents/
